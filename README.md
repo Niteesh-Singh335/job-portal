@@ -13,7 +13,6 @@ Built with Django REST Framework with JWT Auth, Pagination, Filtering, Throttlin
 | Job Sites | https://job-portal-v563.onrender.com/jobs/sites/ |
 | Company Reviews for Site 1 | https://job-portal-v563.onrender.com/jobs/sites/1/review/ |
 | My Reviews | https://job-portal-v563.onrender.com/jobs/review/ |
-| Admin Panel | https://job-portal-v563.onrender.com/admin/ |
 ## 🛠️ Tech Stack
 
 - Python, Django, Django REST Framework
